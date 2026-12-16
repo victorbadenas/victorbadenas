@@ -32,16 +32,16 @@ Machine Learning and AI developer, Sound and Music enthusiast.
 - 💬 Ask me about deep learning, music, image, video games and sound 😊🎵🔊📖<br>
 - 📫 How to reach me: [victor.badenas@gmail.com📧](mailto:victor.badenas@gmail.com)<br>
 
-<p align='center'>
+<!-- <p align='center'>
   <a href="#"><img src="https://github-readme-stats.vercel.app/api?username=victorbadenas&show_icons=true&count_private=true&theme=dark" width="350"></a>
-</p>
+</p> -->
 
-<p align='center'>
+<!-- <p align='center'>
   <a href=""><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorbadenas&theme=dark&hide=jupyter%20notebook,TeX,CMake,MATLAB,Shell,HTML,Perl,PowerShell,CSS,M,Limbo&layout=compact"></a>
-</p>
+</p> -->
 
-<h2 align='center'>💻My Workspace</h2>
-<p align='center'>
+<!-- <h2 align='center'>💻My Workspace</h2> -->
+<!-- <p align='center'>
     <img src='https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white'>
     <img src='https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white'>
     <img src='https://img.shields.io/badge/AMD-Ryzen_7_7840HS-ED1C24?style=for-the-badge&logo=amd&logoColor=black'>
@@ -57,4 +57,4 @@ Machine Learning and AI developer, Sound and Music enthusiast.
 |---|---|---|---|---|
 |[frarch](https://github.com/victorbadenas/frarch)|python|Training Framework for Pytorch Experiments|https://pypi.org/project/frarch/|<a href=""><img src="https://img.shields.io/static/v1?label=frarch&message=v0.1.6&color=blue&style=flat&logo=python"></a>|
 
-</p>
+</p> -->
